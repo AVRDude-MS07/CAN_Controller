@@ -1,0 +1,23 @@
+# Efinity build outputs: keep only the bitstream and hex
+outflow/*
+!outflow/*.bit
+!outflow/*.hex
+
+# Efinity working directories
+work_*/
+
+# Generated IP: keep only the settings needed to regenerate it
+ip/*/*
+!ip/*/settings.json
+
+# Efinity backups and local files
+*.pre_import.xml
+*.bak
+*.log
+
+# Simulation outputs
+*.vvp
+*.vcd
+
+# Vicharak RAH sources: get these from vicharak-in/rah-bit
+rah_rtl/
